@@ -1,0 +1,196 @@
+body,
+html {
+    box-sizing: border-box;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+section,
+div[id] {
+    scroll-margin-top: 80px;
+    /* adjust based on navbar height */
+}
+
+.home-image-1 img {
+    width: 100%;
+    height: 80vh;
+}
+
+.s-red {
+    box-shadow: 0 1rem 3rem rgba(229, 32, 32, 0.5) !important;
+}
+
+.s-cyan {
+    box-shadow: 0 1rem 3rem rgba(6, 226, 255, 0.5) !important;
+}
+
+.s-green {
+    box-shadow: 0 1rem 3rem rgba(7, 255, 48, 0.5) !important;
+}
+
+.s-purple {
+    box-shadow: 0 1rem 3rem rgba(216, 4, 249, 0.5) !important;
+}
+
+.s-yellow {
+    box-shadow: 0 1rem 3rem rgba(222, 255, 34, 0.5) !important;
+}
+
+.m-50 {
+    margin-top: 100px;
+    margin-bottom: 50px !important;
+}
+
+.ts-red {
+    text-shadow:
+        0px 2px 6px rgba(255, 0, 0, 0.55),
+        0px 4px 12px rgba(255, 255, 255, 0.3);
+}
+
+.h-purple:hover {
+    box-shadow: 0 1rem 3rem rgba(236, 44, 243, 0.5) !important;
+    transform: scale(1.05);
+    transition: all 0.2s ease-in-out;
+    background: red !important;
+}
+
+.h-t:hover h5,
+.h-t:hover p,
+.h-r:hover p {
+    color: white !important;
+    text-shadow:
+        0px 2px 6px rgba(255, 0, 0, 0.55),
+        0px 4px 12px rgba(255, 255, 255, 0.3);
+}
+
+.top-img,
+.s-hr {
+    display: none;
+}
+
+.img-size {
+    width: 9rem;
+    height: 9rem;
+}
+
+.middle-img {
+    margin-top: -15%;
+    /* move upward */
+    margin-bottom: -15%;
+    /* move downward */
+    z-index: 1;
+    position: relative;
+}
+
+.img-size-1 {
+    width: 100% !important;
+    height: 70vh !important;
+}
+
+textarea {
+    resize: none;
+}
+
+input:focus+label,
+textarea:focus+label {
+    color: red !important;
+}
+
+#screenMode {
+    border-radius: 1rem 0 0 1rem;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.navbar-brand {
+    color: red !important;
+    font-weight: 900;
+    font-family: 'Parisienne';
+}
+
+.nav-link:hover,
+.navbar-brand:hover {
+    text-shadow: 0 2px 3px rgb(244, 244, 244);
+    text-decoration: underline;
+}
+
+#gameCarousel img {
+    object-fit: cover;
+}
+
+footer {
+    margin-top: 70px;
+}
+
+.target-h {
+    display: none;
+}
+
+.card-hover,
+.card-hover img {
+    transition: all 0.3s ease;
+}
+
+.card-hover {
+    cursor: pointer;
+}
+
+.card-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255, 0, 0, 0.5);
+}
+
+.card-hover:hover .target-h {
+    display: block;
+}
+
+.card-hover:hover img {
+    transform: scale(1.1);
+}
+
+.h-r:hover {
+    transition: all 0.2s ease-in-out;
+    background: red !important;
+    scale: 0.9;
+}
+
+.h-r:hover img {
+    border-color: rgb(10, 9, 11) !important;
+}
+
+.h-r:hover h5 {
+    color: rgb(14, 40, 238) !important;
+    font-weight: 800;
+    text-shadow:
+        0px 2px 6px rgba(108, 238, 234, 0.55),
+        0px 4px 12px rgba(237, 253, 57, 0.3);
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link.active {
+    color: red !important;
+    text-decoration: underline;
+}
+
+.progress {
+    height: 6px;
+    border-radius: 6px;
+}
+
+.skill-card {
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 12px rgba(255,255,255,.12);
+}
+
+.text-purple { color:#9b59b6; }
+.bg-purple { background:#9b59b6; }

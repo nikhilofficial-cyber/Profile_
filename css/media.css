@@ -1,0 +1,27 @@
+@media (max-width: 767px) {
+    .home-image-1 img {
+        height: 50vh;
+    }
+    .lh-lg {
+        line-height: 1.4 !important;
+    }
+    .top-img,.s-hr{
+        display: block !important;
+    }
+    .middle-img{
+        display: none;
+    }
+    .border-sv{
+        border: none !important;
+    }
+    .img-size-1{
+    width: 100% !important;
+    height: 60vh !important;
+}
+}
+@media (min-width: 1200px) {
+    .img-size-1{
+    width: 100% !important;
+    height: 70vh !important;
+}
+}
